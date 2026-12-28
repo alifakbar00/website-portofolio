@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PORTAL</title>
+
+    <!-- cegah "WELCOME TO" berkedip saat halaman dibuka -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="sn-nav" data-sn-follow="true">
+  <div class="sn-bar">
+
+    <a class="sn-brand" href="#home">
+      <span>AFA</span>
+    </a>
+
+    <nav class="sn-menu" aria-label="Main">
+      <ul class="sn-list">
+        <li><a class="sn-link" href="#about" aria-current="page">about</a></li>
+        <li><a class="sn-link" href="#experience">experience</a></li>
+        <li><a class="sn-link" href="#project">project</a></li>
+        <li><a class="sn-link" href="#contact">contact</a></li>
+        <li><a class="sn-link" href="#documentation">documentation</a></li>
+      </ul>
+      <span class="sn-indicator" aria-hidden="true"></span>
+    </nav>
+
+  </div>
+</header>
+
+<!-- OPENING -->
+<section class="hero" id="home">
+  <p class="hero-kecil">WELCOME TO</p>
+  <h1 class="hero-besar">MY PORTOFOLIO</h1>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <img src="myself.png" alt="Foto AFA" class="about-foto">
+
+  <div class="about-teks">
+    <h1>about me</h1>
+    <p>
+      Halo, nama saya Alif Fahrizal Akbar. Saya seorang mahasiswa yang sedang belajar
+      pemrograman web. Saya suka membuat website dan mempelajari
+      hal-hal baru di dunia teknologi.
+    </p>
+    <p>
+      Saat ini saya fokus belajar HTML, CSS, dan JavaScript.
+    </p>
+  </div>
+</section>
+
+
+
+<!-- EXPERIENCE -->
+<section class="halaman" id="experience">
+  <h1>Experience</h1>
+
+  <div class="exp-cards">
+
+    <!-- Kartu 1 -->
+    <article class="exp-card" style="--i:0">
+      <div class="exp-gambar">
+        <img src="youngileather.png" alt="Pengalaman 1">
+      </div>
+      <div class="exp-tulisan">
+        <h2>Judul Pengalaman 1</h2>
+        <p>Deskripsi singkat pengalaman.</p>
+      </div>
+    </article>
+
+    <!-- Kartu 2 -->
+    <article class="exp-card" style="--i:1">
+      <div class="exp-gambar">
+        <img src="shopee.png" alt="Pengalaman 2">
+      </div>
+      <div class="exp-tulisan">
+        <h2>Judul Pengalaman 2</h2>
+        <p>Deskripsi singkat pengalaman.</p>
+      </div>
+    </article>
+
+    <!-- Kartu 3 -->
+    <article class="exp-card" style="--i:2">
+      <div class="exp-gambar">
+        <img src="astro.jpeg" alt="Pengalaman 3">
+      </div>
+      <div class="exp-tulisan">
+        <h2>Judul Pengalaman 3</h2>
+        <p>Deskripsi singkat pengalaman.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- PROJECT -->
+<section class="halaman" id="project">
+  <h1>Project</h1>
+</section>
+
+<!-- CONTACT -->
+<section class="halaman" id="contact">
+  <h1>Contact</h1>
+</section>
+
+<!-- DOCUMENTATION -->
+<section class="halaman" id="documentation">
+  <h1>Documentation</h1>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
